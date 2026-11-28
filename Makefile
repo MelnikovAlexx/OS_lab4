@@ -11,7 +11,7 @@ lib2.so: lib2.c library.h
 	$(CC) $(CFLAGS) -shared -o lib2.so lib2.c
 
 prog1: prog1.c library.h lib1.so
-	$(CC) -o prog1 prog1.c -L. -l1 $(LDLIBS) -Wl,-rpath,.
+	$(CC) -o prog1 prog1.c -L. -l1 -Wl,-rpath,.
 
 prog2: prog2.c library.h
 	$(CC) -o prog2 prog2.c $(LDLIBS)
